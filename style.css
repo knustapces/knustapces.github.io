@@ -255,6 +255,17 @@ label.logo{
     overflow: hidden;
     text-align: center;
  }
+
+/* Keep every event poster inside the same small square, whatever its original size */
+#events .box-container .box img {
+    display: block;
+    width: 200px;
+    height: 200px;
+    max-width: 100%;
+    margin: 0 auto 0.5rem;
+    object-fit: contain;
+    object-position: center;
+ }
  .space{
     background:#eee;
     height: 50px;
@@ -970,7 +981,8 @@ label.logo{
     
     }
      #events .box-container .box  img{
-            width: 250px;
+            width: 200px;
+            height: 200px;
      }
      #event h2 {
     font-size: 20px;
