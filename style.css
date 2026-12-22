@@ -271,6 +271,84 @@ label.logo{
     height: 50px;
  }
 
+    /* Companies section */
+#companies{
+    background: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.company-intro,
+.company-note{
+    max-width: 45rem;
+    margin: 10px auto;
+}
+
+.company-note{
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+.company-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(18rem,100%),1fr));
+    gap: 1.5rem;
+    max-width: 72rem;
+    margin: 20px auto;
+}
+
+.company{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 1rem;
+    background: white;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.company-logo{
+    width: 200px;
+    max-width: 100%;
+    height: 90px;
+    margin-bottom: 0.75rem;
+    object-fit: contain;
+}
+
+/* For logos that are drawn in white */
+.company-logo-dark{
+    padding: 20px;
+    background: #1d1d1b;
+}
+
+/* Calendar icon on the event cards */
+.calendar-svg{
+    height: 1.9em;
+    margin-right: 10px;
+    vertical-align: middle;
+    fill: #9F3CC2;
+}
+
+.company-type{
+    color: #555;
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+.company p{
+    margin: 0.75rem 0;
+}
+
+/* Keeps the links lined up at the bottom of each row */
+.company a{
+    margin-top: auto;
+    color: #9F3CC2;
+    font-size: 1.1em;
+}
+
+.company a:hover{
+    color: #6d2388;
+}
+
     /* Footer Section */
 #footer{
     background: linear-gradient(rgba(159, 60, 194, 0.9),rgba(159, 60, 194, 0.9)),url(images/logo.png) no-repeat;
